@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="student-bg">
+
+<nav>
+  <h2>🎓 Student Panel</h2>
+  <button onclick="logout()">Logout</button>
+</nav>
+
+<div class="container">
+
+  <div class="card">📄 Apply Gate Pass</div>
+  <input type="text" id="reason" placeholder="Reason">
+  <button onclick="applyPass()">Apply</button>
+
+  <div class="card">📋 Your Requests</div>
+  <ul id="passList"></ul>
+
+  <div class="card">🍽 Mess Voting</div>
+  <button onclick="vote('Veg')">🥗 Veg</button>
+  <button onclick="vote('NonVeg')">🍗 Non-Veg</button>
+  <p id="voteResult"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

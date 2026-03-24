@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="admin-bg">
+
+<nav>
+  <h2>🛡️ Admin Panel</h2>
+  <button onclick="logout()">Logout</button>
+</nav>
+
+<div class="container">
+
+  <div class="dashboard">
+    <div class="card">👨‍🎓 Total Students <br><b>120</b></div>
+    <div class="card">⏳ Pending Passes <br><b id="pendingCount">0</b></div>
+    <div class="card">🚪 Vacant Rooms <br><b id="rooms">5</b></div>
+  </div>
+
+  <h3>Gate Pass Requests</h3>
+  <ul id="passList"></ul>
+
+  <h3>Room Management</h3>
+  <button onclick="toggleRoom()">Toggle Room</button>
+  <p id="roomStatus">Room 101: Vacant</p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
