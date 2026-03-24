@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  color: white;
+}
+
+/* BACKGROUNDS */
+.login-bg {
+  background: url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267') no-repeat center/cover;
+}
+
+.student-bg {
+  background: url('https://images.unsplash.com/photo-1503676260728-1c00da094a0b') no-repeat center/cover;
+}
+
+.admin-bg {
+  background: url('https://images.unsplash.com/photo-1497366216548-37526070297c') no-repeat center/cover;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* GLASS UI */
+.login-box, .container {
+  background: rgba(255,255,255,0.1);
+  padding: 25px;
+  margin: 50px auto;
+  width: 320px;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: none;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 10px;
+  background: #00c9a7;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #00b894;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: rgba(0,0,0,0.5);
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: grid;
+  gap: 10px;
+}
+
+/* LIST */
+li {
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+/* PASSWORD */
+.password-box {
+  position: relative;
+}
+
+.password-box span {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  cursor: pointer;
+}
